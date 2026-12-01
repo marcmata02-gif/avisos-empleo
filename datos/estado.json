@@ -1,8 +1,8 @@
 {
  "config": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "areas": [
     "Trade Marketing",
@@ -78,47 +78,47 @@
    "enviadas_ultima": 0,
    "hash": "7c41b7584a09"
   },
-  "runs": 164,
+  "runs": 165,
   "source": "config"
  },
  "empresa:Almirall": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 0
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Almirall"
  },
  "empresa:Charlotte Tilbury": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 198
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Charlotte Tilbury"
  },
  "empresa:Cocunat": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 5
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Cocunat"
  },
  "empresa:Desigual": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 0
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Desigual"
  },
  "empresa:Inditex (Stradivarius, Bershka, Oysho, Massimo Dutti)": {
@@ -133,163 +133,163 @@
  },
  "empresa:Luxe Talent": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 0
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Luxe Talent"
  },
  "empresa:Mango": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 0
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Mango"
  },
  "empresa:Meller": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 16
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Meller"
  },
  "empresa:Mytheresa": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 0
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Mytheresa"
  },
  "empresa:Newflag": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 16
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Newflag"
  },
  "empresa:Nude Project": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 8
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Nude Project"
  },
  "empresa:Olistic": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 0
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Olistic"
  },
  "empresa:Paloma Wool": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 1
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Paloma Wool"
  },
  "empresa:Pronovias": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 24
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Pronovias"
  },
  "empresa:Puig": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
-   "ultimas_ofertas": 44
+   "ultimas_ofertas": 43
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Puig"
  },
  "empresa:Revlon (oficina de Cornellà)": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 83
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Revlon (oficina de Cornellà)"
  },
  "empresa:Thomas Sabo (oficina Iberia)": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
-   "ultimas_ofertas": 36
+   "ultimas_ofertas": 35
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Thomas Sabo (oficina Iberia)"
  },
  "empresa:Veepee": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "ultimas_ofertas": 77
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresa:Veepee"
  },
  "empresas": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
-   "ultimas_ofertas": 508
+   "ultimas_ofertas": 506
   },
-  "runs": 162,
+  "runs": 163,
   "source": "empresas"
  },
  "fashionjobs": {
   "last_error": "",
-  "last_ok": "2026-12-01T08:59:56.417398+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_ok": "2026-12-01T11:18:46.256208+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
-   "ultimas_ofertas": 123
+   "ultimas_ofertas": 125
   },
-  "runs": 143,
+  "runs": 144,
   "source": "fashionjobs"
  },
  "gmail": {
   "last_error": "error: b'[ALERT] Invalid credentials (Failure)'",
   "last_ok": "2026-11-24T09:01:34.593651+00:00",
-  "last_run": "2026-12-01T08:59:56.417398+00:00",
+  "last_run": "2026-12-01T11:18:46.256208+00:00",
   "meta": {
    "por_portal": {},
    "ultimas_ofertas": 0
   },
-  "runs": 144,
+  "runs": 145,
   "source": "gmail"
  },
  "limpieza": {
