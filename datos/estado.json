@@ -1,8 +1,8 @@
 {
  "config": {
   "last_error": "",
-  "last_ok": "2026-12-19T22:55:16.485964+00:00",
-  "last_run": "2026-12-19T22:55:16.485964+00:00",
+  "last_ok": "2026-12-19T23:19:45.763054+00:00",
+  "last_run": "2026-12-19T23:19:45.763054+00:00",
   "meta": {
    "areas": [
     "Trade Marketing",
@@ -78,7 +78,7 @@
    "enviadas_ultima": 0,
    "hash": "7c41b7584a09"
   },
-  "runs": 511,
+  "runs": 512,
   "source": "config"
  },
  "empresa:Almirall": {
